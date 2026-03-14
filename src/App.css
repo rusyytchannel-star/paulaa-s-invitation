@@ -1,0 +1,228 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(160deg, #111, #1a1a1a);
+  color: white;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.container {
+  text-align: center;
+  padding: 100px 20px;
+  max-width: 700px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   BACKGROUND SPARKLES
+========================= */
+.sparkles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.sparkle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #d4af37;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: sparkleMove 6s linear infinite;
+}
+
+@keyframes sparkleMove {
+  0% { transform: translateY(0) translateX(0); opacity: 0.8; }
+  50% { transform: translateY(-50vh) translateX(50px); opacity: 0.4; }
+  100% { transform: translateY(-100vh) translateX(-50px); opacity: 0; }
+}
+
+/* =========================
+   TITLE
+========================= */
+.title {
+  font-size: 60px;
+  color: #d4af37;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(212,175,55,0.6);
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #ccc;
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* =========================
+   CELEBRANT NAME
+========================= */
+.name {
+  font-size: 48px;
+  color: #e7e7e6;
+  margin-top: 20px;
+  text-shadow: 0 0 10px #d4af37;
+}
+
+/* =========================
+   DETAILS
+========================= */
+.details {
+  margin-top: 40px;
+  font-size: 20px;
+  color: #cfcfcf;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.details p:hover {
+  color: #ffd700;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* =========================
+   HERO IMAGE
+========================= */
+.hero-image {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 12px;
+  margin-top: 30px;
+  border: 2px solid #e6e2d8;
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.5);
+  transition: transform 0.5s, box-shadow 0.5s;
+
+}
+
+.hero-image:hover {
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.8);
+}
+
+/* =========================
+   COUNTDOWN
+========================= */
+.countdown {
+  margin-top: 60px;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.timer div {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 90px;
+  border: 1px solid #e7e1cb;
+}
+
+.timer h3 {
+  font-size: 32px;
+  margin: 0;
+  color: #e7dfc5;
+}
+
+.timer p {
+  margin: 0;
+  font-size: 14px;
+  color: #cfcfcf;
+}
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 80px 20px;
+  }
+
+  .title {
+    font-size: 44px;
+  }
+
+  .name {
+    font-size: 34px;
+  }
+
+  .details {
+    font-size: 18px;
+  }
+
+  .timer {
+    gap: 15px;
+  }
+
+  .timer div {
+    padding: 16px;
+    min-width: 70px;
+  }
+
+  .timer h3 {
+    font-size: 26px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .container {
+    padding: 60px 15px;
+  }
+
+  .title {
+    font-size: 34px;
+  }
+
+  .name {
+    font-size: 26px;
+  }
+
+  .details {
+    font-size: 16px;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+
+  .timer {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .timer div {
+    min-width: 60px;
+    padding: 14px;
+  }
+
+  .timer h3 {
+    font-size: 22px;
+  }
+
+  .timer p {
+    font-size: 12px;
+  }
+
+}
